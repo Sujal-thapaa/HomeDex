@@ -1,0 +1,144 @@
+/* Home page: hero slideshow */
+.hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(11, 29, 74, 0.55), rgba(11, 29, 74, 0.75));
+}
+
+.hero-content {
+  position: relative;
+  max-width: 780px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 28px;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 25px;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-dots button {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero-dots button.active {
+  background-color: #ffffff;
+}
+
+/* Problem and purpose */
+.two-col img {
+  border-radius: 12px;
+}
+
+.two-col p {
+  margin-bottom: 15px;
+  color: #5f6b66;
+}
+
+.number-list {
+  padding-left: 22px;
+  font-weight: bold;
+}
+
+/* Housing facts */
+.stats {
+  background-image: linear-gradient(rgba(11, 29, 74, 0.9), rgba(11, 29, 74, 0.9)), url("../images/image7.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  color: #ffffff;
+  text-align: center;
+}
+
+.section-title.light {
+  margin-bottom: 35px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.stat {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 25px 15px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #f2994a;
+}
+
+.stat-note {
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+/* Card links styled like buttons */
+.card-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  background-color: #0a5fe0;
+  color: #ffffff;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card-link:hover {
+  background-color: #0b1d4a;
+}
+
+/* Housing tip box */
+.tip-box {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background-color: #e8f0fd;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.tip-box img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+.tip-box p {
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+}

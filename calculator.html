@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate how much rent you can afford using the 30% rule.">
+  <title>Budget Calculator | HomeDex</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Header with logo and menu -->
+  <header>
+    <nav class="container nav-bar">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="HomeDex logo"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html">Find Housing</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="calculator.html" class="active">Budget Calculator</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-banner" style="background-image: url('images/image4.jpg');">
+      <h1>Rent Budget Calculator</h1>
+      <p>Find out how much rent fits your income before you start your search.</p>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="calc-box">
+
+          <!-- Income form -->
+          <form id="calcForm" novalidate>
+            <h2>Your Information</h2>
+            <p class="muted">Enter your numbers below. Nothing is sent anywhere - all math happens in your browser.</p>
+
+            <div class="form-group">
+              <label for="income">Monthly salary ($)</label>
+              <input type="number" id="income" min="0" placeholder="e.g. 3000">
+              <p class="error-msg" id="incomeError"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="utilities">Estimated utilities per month ($)</label>
+              <input type="number" id="utilities" min="0" value="150">
+              <p class="error-msg" id="utilitiesError"></p>
+            </div>
+
+            <button type="submit" class="btn">Calculate</button>
+            <button type="reset" class="btn btn-orange" id="calcReset">Clear</button>
+          </form>
+
+          <!-- Results -->
+          <div class="calc-result">
+            <h2>Your Results</h2>
+            <div id="resultText">
+              <p>Fill in the form and click <strong>Calculate</strong> to see your budget.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The 30% rule -->
+    <section class="bg-white">
+      <div class="container">
+        <h2 class="section-title">Understanding the 30% Rule</h2>
+        <p class="section-subtitle">Housing experts and the U.S. Department of Housing and Urban Development (HUD) use 30% of income as a guide for affordable housing.</p>
+        <div class="card-grid info-cards">
+          <article class="card">
+            <img src="images/image9.jpg" alt="A modest home with a front yard">
+            <div class="card-body">
+              <h3>30% or less</h3>
+              <p><strong>Affordable.</strong> You should have enough left for food, transportation, health care, and savings.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/image1.jpg" alt="City apartment buildings">
+            <div class="card-body">
+              <h3>30% - 50%</h3>
+              <p><strong>Cost burdened.</strong> Rent takes a large share of income, leaving less room for other needs.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/image7.jpg" alt="Tall residential towers">
+            <div class="card-body">
+              <h3>Over 50%</h3>
+              <p><strong>Severely cost burdened.</strong> Look into rent assistance programs on our <a href="resources.html">Resources</a> page.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HomeDex</h3>
+          <p>Helping our community find safe and affordable housing through clear, organized information.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="listings.html">Find Housing</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="calculator.html">Budget Calculator</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Need Help Now?</h3>
+          <ul>
+            <li>Call <strong>2-1-1</strong> for local help</li>
+            <li><a href="https://www.hud.gov" target="_blank">HUD.gov</a></li>
+            <li><a href="https://www.211.org" target="_blank">211.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HomeDex &middot; CSCI 3030 Final Project.</p>
+    </div>
+  </footer>
+
+  <script src="js/calculator.js"></script>
+</body>
+</html>

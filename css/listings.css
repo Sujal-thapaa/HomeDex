@@ -1,0 +1,182 @@
+/* Styles only for the Find Housing page */
+.title-bar {
+  background: linear-gradient(to right, #0b1d4a, #0a5fe0);
+  color: #ffffff;
+  padding: 35px 0;
+}
+
+.listing-area {
+  padding: 30px 0 50px;
+}
+
+/* Filters on the left, homes on the right */
+.listing-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+aside {
+  position: sticky;
+  top: 90px;
+}
+
+fieldset {
+  border: 2px solid #0a5fe0;
+  border-radius: 10px;
+  background-color: #ffffff;
+  padding: 18px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+fieldset label {
+  margin-top: 12px;
+}
+
+.check-label input {
+  width: auto;
+}
+
+.plain-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 9px;
+  background-color: #f2994a;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.result-count {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+#listingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Home cards */
+.listing {
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.listing:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.listing-photo {
+  position: relative;
+}
+
+.price-tag,
+.type-tag {
+  position: absolute;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.price-tag {
+  bottom: 10px;
+  left: 10px;
+  background-color: #0b1d4a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.type-tag {
+  top: 10px;
+  right: 10px;
+  background-color: #ffffff;
+}
+
+.listing-info {
+  padding: 15px;
+}
+
+/* Details table with striped rows */
+.listing-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.listing-table th,
+.listing-table td {
+  padding: 5px 8px;
+  text-align: left;
+}
+
+.listing-table tr:nth-child(odd) {
+  background-color: #f4f7fd;
+}
+
+.yes {
+  color: #1e8e3e;
+}
+
+.no {
+  color: #c0392b;
+}
+
+.features {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.features li {
+  background-color: #e8f0fd;
+  padding: 3px 10px;
+  border-radius: 15px;
+}
+
+.plain-btn.small {
+  width: auto;
+  margin-top: 0;
+  padding: 7px 18px;
+  background-color: #0a5fe0;
+}
+
+/* Description that slides in when "Show Details" is clicked */
+.listing-desc {
+  display: none;
+  margin-top: 12px;
+  padding: 10px;
+  background-color: #fff6ec;
+  border-left: 4px solid #f2994a;
+  animation: slideDown 0.4s;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.no-results {
+  display: none;
+  padding: 20px;
+  border: 2px dashed #b8c2cc;
+  text-align: center;
+}

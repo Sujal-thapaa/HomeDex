@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and filter affordable housing options in our community.">
+  <title>Find Housing | HomeDex</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+  <!-- Header with logo and menu -->
+  <header>
+    <nav class="container nav-bar">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="HomeDex logo"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html" class="active">Find Housing</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="calculator.html">Budget Calculator</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page title -->
+    <section class="title-bar">
+      <div class="container">
+        <h1>Find Housing</h1>
+        <p>Use the filters on the left to find a home that fits your budget and needs.</p>
+      </div>
+    </section>
+
+    <section class="listing-area">
+      <div class="container listing-layout">
+
+        <!-- Filter form -->
+        <aside>
+          <form id="filterForm">
+            <fieldset>
+              <legend>Filter Homes</legend>
+
+              <label for="search">Search</label>
+              <input type="text" id="search" placeholder="Name or area">
+
+              <label for="maxPrice">Max Rent: <span id="priceLabel">$2000</span></label>
+              <input type="range" id="maxPrice" min="400" max="2000" step="50" value="2000">
+
+              <label for="bedrooms">Bedrooms</label>
+              <select id="bedrooms">
+                <option value="any">Any</option>
+                <option value="0">Studio / Room</option>
+                <option value="1">1 Bedroom</option>
+                <option value="2">2 Bedrooms</option>
+                <option value="3">3+ Bedrooms</option>
+              </select>
+
+              <label for="type">Type</label>
+              <select id="type">
+                <option value="any">Any</option>
+                <option value="Apartment">Apartment</option>
+                <option value="House">House</option>
+                <option value="Shared Room">Shared Room</option>
+                <option value="Senior Housing">Senior Housing</option>
+              </select>
+
+              <label for="sort">Sort By</label>
+              <select id="sort">
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="beds">Most Bedrooms</option>
+              </select>
+
+              <label class="check-label"><input type="checkbox" id="petsOnly"> Pets allowed only</label>
+
+              <button type="reset" class="plain-btn">Reset Filters</button>
+            </fieldset>
+          </form>
+        </aside>
+
+        <div>
+          <p class="result-count" id="resultCount"></p>
+
+          <!-- Homes are added here by listings.js -->
+          <div id="listingGrid"></div>
+
+          <p class="no-results" id="noResults">No homes match your filters. Try raising your max rent or choosing "Any".</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HomeDex</h3>
+          <p>Helping our community find safe and affordable housing through clear, organized information.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="listings.html">Find Housing</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="calculator.html">Budget Calculator</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Need Help Now?</h3>
+          <ul>
+            <li>Call <strong>2-1-1</strong> for local help</li>
+            <li><a href="https://www.hud.gov" target="_blank">HUD.gov</a></li>
+            <li><a href="https://www.211.org" target="_blank">211.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HomeDex &middot; CSCI 3030 Final Project.</p>
+    </div>
+  </footer>
+
+  <script src="js/listings.js"></script>
+</body>
+</html>

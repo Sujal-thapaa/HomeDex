@@ -1,0 +1,130 @@
+/* Shared styles for the smaller pages:
+   resources.html, calculator.html, and contact.html */
+.narrow {
+  max-width: 800px;
+}
+
+.muted {
+  color: #5f6b66;
+  margin-bottom: 15px;
+}
+
+.side-img {
+  border-radius: 12px;
+}
+
+/* Resources page */
+.card-body .category {
+  color: #f2994a;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.resource-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  background-color: #0a5fe0;
+  color: #ffffff;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.resource-link:hover {
+  background-color: #0b1d4a;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.checklist li {
+  border-bottom: 1px solid #e3e8e5;
+  padding: 8px 0;
+}
+
+.checklist label {
+  font-weight: normal;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+}
+
+.checklist input {
+  width: 20px;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border-left: 5px solid #0a5fe0;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 15px;
+}
+
+.faq-item ul {
+  padding-left: 20px;
+}
+
+/* Calculator page */
+.calc-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  padding: 35px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.calc-result {
+  background-color: #e8f0fd;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.calc-result p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.info-cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Contact page */
+.goal-list {
+  padding-left: 22px;
+}
+
+.goal-list li {
+  padding: 6px 0;
+}
+
+.contact-form {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+}
+
+.char-count {
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+.success-box {
+  display: none;
+  background-color: #e8f0fd;
+  border-left: 5px solid #0a5fe0;
+  padding: 18px;
+  margin-top: 15px;
+}
