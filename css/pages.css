@@ -96,6 +96,21 @@
   font-size: 1.1rem;
 }
 
+.good {
+  color: #1e8e3e;
+  font-weight: bold;
+}
+
+.warn {
+  color: #d97d2e;
+  font-weight: bold;
+}
+
+.bad {
+  color: #c0392b;
+  font-weight: bold;
+}
+
 .info-cards {
   grid-template-columns: repeat(3, 1fr);
 }
